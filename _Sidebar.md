@@ -1,2 +1,2 @@
-# General
-## Pastebin
+### General
+- [pastebin](/pastebin)
