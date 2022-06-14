@@ -1,2 +1,3 @@
 ### General
-- [pastebin](/pastebin)
+- Config
+  - [Pastebin](/CodeRedeemScript/wiki/Pastebin)
