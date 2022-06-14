@@ -1,3 +1,3 @@
 ### General
 - Config
-  - [Pastebin](/CodeRedeemScript/wiki/Pastebin)
+  - [Pastebin](/spikehidden/CodeRedeemScript/wiki/Pastebin)
